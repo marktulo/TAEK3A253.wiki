@@ -12,7 +12,7 @@ Peruskäyttöjärjestelmä on **Windows 11 Pro 24H2** koontikäännös `26100.15
 * Word
 * Excel
 * PowerPoint
-* PDFGear
+* PDFGear https://www.pdfgear.com/
 * Draw.io Desktop
 * Visual Studio Code
 * Github Desktop
