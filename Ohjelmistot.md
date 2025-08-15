@@ -3,9 +3,9 @@ Peruskäyttöjärjestelmä on **Windows 11 Pro 24H2** koontikäännös `26100.15
 
 # Apuohjelmat
 * ShareX-kuvakaappaus https://getsharex.com/
-* Git-versiohallinta 
-* WinSCP-tiedonsiirto-ohjelma
-* PuTTY-pääteohjelma
+* Git-versiohallinta https://git-scm.com/
+* WinSCP-tiedonsiirto-ohjelma https://winscp.net/eng/index.php
+* PuTTY-pääteohjelma https://www.putty.org/
 
 # Sovellusohjelmat
 * VMWare Workstation Pro
